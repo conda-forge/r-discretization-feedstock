@@ -3,7 +3,7 @@
 
 package:
   name: r-discretization
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f3ce4851e1c1e388cafd5b195c8bb833cfcab13e691984066b23fe1c33887d4a
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
